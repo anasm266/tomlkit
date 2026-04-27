@@ -89,7 +89,7 @@ def dump(data: Mapping[str, Any], fp: IO[str], *, sort_keys: bool = False) -> No
     fp.write(dumps(data, sort_keys=sort_keys))
 
 
-def parse(string: str | bytes) -> TOMLDocument:
+def parse(string: str | bytes, mode: str) -> TOMLDocument:
     """
     Parses a string or bytes into a TOMLDocument.
     """
